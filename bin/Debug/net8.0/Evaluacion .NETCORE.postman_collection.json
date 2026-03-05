@@ -1,0 +1,649 @@
+{
+  "info": {
+    "_postman_id": "a3850635-4646-4715-a98a-082533f10433",
+    "name": "Evaluacion .NETCORE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44060653"
+  },
+  "item": [
+    {
+      "name": "https://localhost:7290/api/Auth/login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\":\"user\",\r\n    \"password\":\"user123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/Auth/login",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "Auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2MDE0MTQsImV4cCI6MTc3MDYwODYxNCwiaWF0IjoxNzcwNjAxNDE0fQ.WO_4dmpHuJ9af9zr0WM9WOODGFNkJBnRVPa97_Qg774",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"baseCurrency\": \"EUR\",\r\n  \"targetCurrency\": \"ZAR\",\r\n  \"rate\": 30.000000,\r\n  \"date\": \"2026-02-09T01:44:18.087Z\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/30",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/30",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "30"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/31",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2MDE0MTQsImV4cCI6MTc3MDYwODYxNCwiaWF0IjoxNzcwNjAxNDE0fQ.WO_4dmpHuJ9af9zr0WM9WOODGFNkJBnRVPa97_Qg774",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"rate\": 85.000000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/30",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "30"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/29",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NDk3OTAsImV4cCI6MTc3MDY1Njk5MCwiaWF0IjoxNzcwNjQ5NzkwfQ.bPjbsXYwILCAll-DIVIGlLmSt_pFQRCuBqFFplNp4FY",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/29",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "29"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/currency/EUR",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NDk3OTAsImV4cCI6MTc3MDY1Njk5MCwiaWF0IjoxNzcwNjQ5NzkwfQ.bPjbsXYwILCAll-DIVIGlLmSt_pFQRCuBqFFplNp4FY",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/currency/EUR",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "currency",
+            "EUR"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/currency/EUR",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NDk3OTAsImV4cCI6MTc3MDY1Njk5MCwiaWF0IjoxNzcwNjQ5NzkwfQ.bPjbsXYwILCAll-DIVIGlLmSt_pFQRCuBqFFplNp4FY",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "[\r\n    {\r\n        \"targetCurrency\": \"EUR\",\r\n        \"rate\": 0\r\n    }\r\n]\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/currency/EUR",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "currency",
+            "EUR"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/currency/EUR",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NTc0MDgsImV4cCI6MTc3MDY2NDYwOCwiaWF0IjoxNzcwNjU3NDA4fQ.pCdcnRRX8ldiMVkHlW0JkAfTzVFi_xEO9CXLb2v5EO8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/currency/EUR",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "currency",
+            "EUR"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/average",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NTc0MDgsImV4cCI6MTc3MDY2NDYwOCwiaWF0IjoxNzcwNjU3NDA4fQ.pCdcnRRX8ldiMVkHlW0JkAfTzVFi_xEO9CXLb2v5EO8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/average?baseCurrency=EUR&targetCurrency=USD&start=2026-02-01&end=2026-02-28",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "average"
+          ],
+          "query": [
+            {
+              "key": "baseCurrency",
+              "value": "EUR"
+            },
+            {
+              "key": "targetCurrency",
+              "value": "USD"
+            },
+            {
+              "key": "start",
+              "value": "2026-02-01"
+            },
+            {
+              "key": "end",
+              "value": "2026-02-28"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/minmax",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NTc0MDgsImV4cCI6MTc3MDY2NDYwOCwiaWF0IjoxNzcwNjU3NDA4fQ.pCdcnRRX8ldiMVkHlW0JkAfTzVFi_xEO9CXLb2v5EO8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/minmax?baseCurrency=EUR&targetCurrency=USD&start=2026-02-01&end=2026-02-28",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "minmax"
+          ],
+          "query": [
+            {
+              "key": "baseCurrency",
+              "value": "EUR"
+            },
+            {
+              "key": "targetCurrency",
+              "value": "USD"
+            },
+            {
+              "key": "start",
+              "value": "2026-02-01"
+            },
+            {
+              "key": "end",
+              "value": "2026-02-28"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/sync/latest",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NTc0MDgsImV4cCI6MTc3MDY2NDYwOCwiaWF0IjoxNzcwNjU3NDA4fQ.pCdcnRRX8ldiMVkHlW0JkAfTzVFi_xEO9CXLb2v5EO8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/sync/latest?baseCurrency=EUR",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "sync",
+            "latest"
+          ],
+          "query": [
+            {
+              "key": "baseCurrency",
+              "value": "EUR"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/sync/historical",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6InVzZXIiLCJuYmYiOjE3NzA2NTc0MDgsImV4cCI6MTc3MDY2NDYwOCwiaWF0IjoxNzcwNjU3NDA4fQ.pCdcnRRX8ldiMVkHlW0JkAfTzVFi_xEO9CXLb2v5EO8",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/sync/historical?date=2026-02-09&baseCurrency=EUR",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "sync",
+            "historical"
+          ],
+          "query": [
+            {
+              "key": "date",
+              "value": "2026-02-09"
+            },
+            {
+              "key": "baseCurrency",
+              "value": "EUR"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/frankfurter/latest",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/frankfurter/latest",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "frankfurter",
+            "latest"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/frankfurter/historical",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/frankfurter/historical?date=2026-02-09&baseCurrency=EUR",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "frankfurter",
+            "historical"
+          ],
+          "query": [
+            {
+              "key": "date",
+              "value": "2026-02-09"
+            },
+            {
+              "key": "baseCurrency",
+              "value": "EUR"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7290/api/ExchangeRates/frankfurter/convert",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7290/api/ExchangeRates/frankfurter/convert?amount=25000&from=EUR&to=USD&date=2026-02-09",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7290",
+          "path": [
+            "api",
+            "ExchangeRates",
+            "frankfurter",
+            "convert"
+          ],
+          "query": [
+            {
+              "key": "amount",
+              "value": "25000"
+            },
+            {
+              "key": "from",
+              "value": "EUR"
+            },
+            {
+              "key": "to",
+              "value": "USD"
+            },
+            {
+              "key": "date",
+              "value": "2026-02-09"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
